@@ -1,0 +1,34 @@
+/* frontend/src/index.css */
+@import "tailwindcss";
+
+@theme {
+  --color-primary-light: #6366f1;
+  --color-primary: #4f46e5;
+  --color-primary-dark: #4338ca;
+
+  --color-secondary-light: #38bdf8;
+  --color-secondary: #0ea5e9;
+  --color-secondary-dark: #0284c7;
+
+  --color-accent-light: #fbbf24;
+  --color-accent: #f59e0b;
+  --color-accent-dark: #d97706;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-2 rounded-lg hover:bg-secondary-dark transition duration-200;
+  }
+
+  .input-primary {
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary;
+  }
+}
